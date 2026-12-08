@@ -15,11 +15,6 @@ and failures are fed back until it passes or runs out of attempts.
 
     python -m pytest -v
 
-## Known limits (do not expose this to the internet)
-- No authentication or rate limiting.
-- Jobs are in memory and lost on restart.
-- Containers share the host kernel; stronger isolation would use gVisor or microVMs.
-- Generated code runs in the same process as the tests, so hostile code can still tamper with them.
 
 ## Next steps
 1. Token-bucket rate limiter on POST /jobs.
